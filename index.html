@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voxlit by Coreova - Reddit Customer Research & Intelligence Extension</title>
+    <meta name="description" content="Install Voxlit, the Reddit customer research Chrome extension. Find painful problems, exact language, JTBD cards, opportunity scores, source-backed reports, exports, and rival signals. First paid purchases include a 7-day fair-use refund window.">
+    <meta name="keywords" content="Reddit research tool, Reddit customer research, Reddit intelligence, pain point discovery, customer language, SaaS idea validation, audience research Chrome extension, competitor monitoring, product research, market research">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#070A16">
+    <link rel="canonical" href="https://coreova.github.io/voxlit/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://coreova.github.io/voxlit/">
+    <meta property="og:title" content="Voxlit by Coreova - Reddit Customer Research Extension">
+    <meta property="og:description" content="Find product pain, exact customer language, opportunity scores, source-backed reports, exports, and rival signals from Reddit conversations.">
+    <meta property="og:image" content="https://coreova.github.io/voxlit/assets/voxlit-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Voxlit by Coreova">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Voxlit by Coreova - Reddit Customer Research Extension">
+    <meta name="twitter:description" content="Install the Chrome extension for Reddit customer research, source-backed evidence, exact language, opportunity scores, and rival signals.">
+    <meta name="twitter:image" content="https://coreova.github.io/voxlit/assets/voxlit-og.png">
+
+    <link rel="icon" href="./assets/voxlit-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./assets/voxlit-icon128.png">
+    <link rel="stylesheet" href="./styles.css">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Voxlit",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Chrome",
+        "description": "A Chrome extension and Reddit customer research engine that turns Reddit conversations into painful problems, exact customer language, source-backed evidence, opportunity scores, competitor insights, reports, exports, and monitoring workflows.",
+        "url": "https://coreova.github.io/voxlit/",
+        "installUrl": "https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Coreova",
+          "url": "https://coreova.github.io/"
+        },
+        "offers": {
+          "@type": "OfferCatalog",
+          "name": "Voxlit plans",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Free",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "3 Lite research runs per free cycle."
+            },
+            {
+              "@type": "Offer",
+              "name": "Starter",
+              "price": "19",
+              "priceCurrency": "USD",
+              "description": "15 Lite or Standard research runs per billing cycle with evidence-backed reports, basic exports where supported, and a 7-day fair-use refund window for first paid purchases."
+            },
+            {
+              "@type": "Offer",
+              "name": "Founder",
+              "price": "49",
+              "priceCurrency": "USD",
+              "description": "75 Lite, Standard, or Deep research runs per billing cycle with JTBD cards, opportunity scores, source bibliography, advanced exports, monitoring, rival signals where supported, and a 7-day fair-use refund window for first paid purchases."
+            },
+            {
+              "@type": "Offer",
+              "name": "Team",
+              "price": "129",
+              "priceCurrency": "USD",
+              "description": "75 research runs per billing cycle, Founder features, a 5-seat allowance where supported, support-assisted team setup, and a 7-day fair-use refund window for first paid purchases."
+            }
+          ]
+        }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Voxlit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Voxlit is a Chrome extension and Reddit customer research engine by Coreova. It turns Reddit conversations into painful problems, exact customer language, source-backed evidence, opportunity scores, rival insights, reports, exports, and monitoring workflows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Voxlit free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Free plan includes 3 Lite research runs per free cycle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why upgrade inside the extension?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The extension-first flow includes authenticated user context, which helps payment map to the correct Supabase account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I sync my plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open the Voxlit extension, go to Settings > Billing, click Sync Plan, and wait for entitlement status to refresh. If it does not update immediately, wait 1-2 minutes and click Sync Plan again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I paste source text manually?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Manual pasted-source analysis is available for approved public source text and counts as a research run."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the website sell plans directly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Install Voxlit first, sign in inside the extension, and upgrade from Settings > Billing so checkout maps to the right account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do paid plans include a refund window?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. First paid Starter, Founder, and Team purchases include a 7-day fair-use refund window when paid features have not been substantially used. Contact Coreova Support within 7 days with your Voxlit account email and LemonSqueezy receipt or order ID."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Voxlit a scraper or outreach tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Voxlit is for user-initiated Reddit research, source-backed reports, and exports. It does not automate spam or outreach."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Paid upgrades start inside the signed-in extension. Do not add direct LemonSqueezy buy links. -->
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Voxlit home">
+          <img src="./assets/voxlit-icon.svg" width="40" height="40" alt="">
+          <span>Voxlit</span>
+          <small>by Coreova</small>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <div class="nav-menu" id="site-menu" data-nav-menu>
+          <a href="#proof">Proof</a>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#use-cases">Use cases</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-menu-cta" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+        </div>
+
+        <a class="nav-cta" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="success-banner" data-success-banner hidden>
+        <div class="success-inner">
+          <div class="success-main">
+            <span class="success-mark" aria-hidden="true"></span>
+            <div class="success-copy">
+              <strong>Payment received</strong>
+              <span>Open Voxlit &rarr; Settings &rarr; Billing &rarr; Sync Plan. If it does not update, wait 1-2 minutes and sync again.</span>
+            </div>
+          </div>
+          <div class="success-actions">
+            <a class="button button-small button-primary" href="#sync-plan">Sync Plan instructions</a>
+            <a class="button button-small button-soft" href="#pricing">Back to pricing</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="success-banner auth-banner" data-auth-banner hidden>
+        <div class="success-inner">
+          <div class="success-main">
+            <span class="success-mark" aria-hidden="true"></span>
+            <div class="success-copy">
+              <strong data-auth-title>Email confirmed</strong>
+              <span data-auth-message>Open Voxlit and sign in with the account you just confirmed.</span>
+            </div>
+          </div>
+          <div class="success-actions">
+            <a class="button button-small button-primary" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Open Voxlit</a>
+            <a class="button button-small button-soft" href="#install">Install steps</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="signal-field" aria-hidden="true">
+          <span class="scan-line"></span>
+          <i class="dot dot-a"></i>
+          <i class="dot dot-b"></i>
+          <i class="dot dot-c"></i>
+          <i class="dot dot-d"></i>
+          <i class="orbit orbit-a"></i>
+          <i class="orbit orbit-b"></i>
+        </div>
+
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Reddit customer research for builders</p>
+            <h1 id="hero-title">Find the Reddit pain before you build the wrong thing.</h1>
+            <p class="hero-lede">Voxlit by Coreova turns Reddit threads and approved pasted source text into product pain, exact buyer language, JTBD cards, opportunity scores, source-backed reports, exports, and rival/workaround signals.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit Free</a>
+              <a class="button button-secondary" href="#pricing">View plans and refund window</a>
+            </div>
+            <div class="hero-proof-row" aria-label="Voxlit plan and workflow highlights">
+              <span>Free includes 3 research runs per free cycle</span>
+              <span>7-day fair-use refund window</span>
+              <span>Upgrade inside Voxlit after sign-in</span>
+            </div>
+          </div>
+
+          <div class="signal-board reveal" aria-label="Voxlit Reddit Signal Board product mockup">
+            <div class="signal-chip chip-a"><span></span> Illustrative report mockup</div>
+            <div class="signal-chip chip-b"><span></span> Source-backed signals</div>
+            <div class="signal-board-shell">
+              <div class="signal-board-top">
+                <div class="window-dots"><i></i><i></i><i></i></div>
+                <span>Reddit Signal Board</span>
+                <em>Score 86</em>
+              </div>
+
+              <article class="source-card">
+                <span class="panel-label">Approved Reddit source</span>
+                <h3>Onboarding friction research</h3>
+                <p>Illustrative source text: "The setup work takes longer than the actual customer call."</p>
+                <div class="source-meta" aria-label="Thread scan details">
+                  <span>Thread or pasted text</span>
+                  <span>Quotes kept with context</span>
+                </div>
+              </article>
+
+              <section class="signal-lane" aria-label="Extracted Reddit intelligence">
+                <article class="signal-tile pain"><span>Pain cluster</span><strong>Setup drag before value</strong><small>Intensity, frequency, confidence</small></article>
+                <article class="signal-tile quote"><span>Customer language</span><strong>"setup is the expensive part"</strong><small>Exact phrase bank</small></article>
+                <article class="signal-tile market"><span>Opportunity score</span><strong>Pain, money, gap, rivals</strong><small>Qualitative breakdown</small></article>
+                <article class="signal-tile rival"><span>Rival/workaround</span><strong>Docs, spreadsheets, manual SOPs</strong><small>Switching and gap signals</small></article>
+              </section>
+
+              <section class="output-lane" aria-label="Voxlit outputs">
+                <article>
+                  <span>JTBD card</span>
+                  <strong>When setup blocks progress...</strong>
+                  <small>Job, context, evidence</small>
+                </article>
+                <article>
+                  <span>Bibliography</span>
+                  <strong>Source quotes and links</strong>
+                  <small>Exported where supported</small>
+                </article>
+              </section>
+              </div>
+            </div>
+          </div>
+      </section>
+
+      <section class="metric-strip" aria-label="Voxlit product facts">
+        <div class="metric-grid">
+          <div><span>Research input</span><strong>Reddit threads, subreddit topics, or approved pasted source text</strong></div>
+          <div><span>Evidence layer</span><strong>Quotes, confidence, and source bibliography stay attached</strong></div>
+          <div><span>Decision output</span><strong>JTBD, opportunity scores, copy angles, reports, and exports</strong></div>
+          <div><span>Paid flow</span><strong>Install free, upgrade inside Voxlit, fair-use refund window</strong></div>
+        </div>
+      </section>
+
+      <section class="section proof-section" id="proof">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Why builders use it</p>
+            <h2>One Reddit research run should answer product, copy, and market questions.</h2>
+            <p>Voxlit is built for the moment before you spend weeks building, writing, pitching, or prioritizing from gut feeling.</p>
+          </div>
+          <div class="proof-grid">
+            <article class="proof-card reveal"><span>01</span><h3>What pain is repeated?</h3><p>Spot complaints that show up across comments, not just the loudest single quote.</p></article>
+            <article class="proof-card reveal"><span>02</span><h3>What words do buyers use?</h3><p>Turn exact phrases, objections, and workaround language into better positioning and content.</p></article>
+            <article class="proof-card reveal"><span>03</span><h3>Where is the gap?</h3><p>Compare pain, money signals, confidence, rival mentions, and workarounds before choosing a bet.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section problem-section" id="problem">
+        <div class="section-inner split">
+          <div class="section-heading reveal">
+            <p class="eyebrow">The problem</p>
+            <h2>Manual Reddit research buries buying signals under noise.</h2>
+            <p>Reddit comments hold raw customer truth, but the workflow usually becomes screenshots, scattered notes, forgotten quotes, and missed competitor mentions. Voxlit turns that mess into a research artifact you can revisit.</p>
+          </div>
+          <div class="messy-vs-clean reveal">
+            <div class="messy-card">
+              <span>Before</span>
+              <p>Long thread. Nested comments. Half-useful replies. Competitor mentions. Pricing complaints. No structure.</p>
+              <div class="messy-lines"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="clean-card">
+              <span>After Voxlit</span>
+              <ul>
+                <li>Pain clusters ranked by intensity and evidence</li>
+                <li>Exact customer phrases saved with context</li>
+                <li>Rival and workaround signals separated</li>
+                <li>Reports and exports available by plan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section solution-section" id="solution">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">The intelligence layer</p>
+            <h2>Voxlit turns public conversations into structured go-to-market decisions.</h2>
+            <p>Use it before you build, write, pitch, prioritize, or enter a market. Every serious insight keeps source-backed evidence nearby, so customer language stays auditable instead of becoming vague AI summary dust.</p>
+          </div>
+          <div class="solution-stack">
+            <article class="story-card reveal"><span>01</span><h3>Mine the market</h3><p>Run Reddit research across a thread, subreddit group, topic, or pasted source text to surface repeated pain with quote evidence.</p></article>
+            <article class="story-card reveal"><span>02</span><h3>Capture the voice</h3><p>Save exact customer language for positioning, onboarding, content, objections, and FAQs without stripping away source context.</p></article>
+            <article class="story-card reveal"><span>03</span><h3>Score the opportunity</h3><p>Use JTBD cards and qualitative score breakdowns to judge pain intensity, monetization, confidence, gaps, and rival pressure.</p></article>
+            <article class="story-card reveal"><span>04</span><h3>Move the work</h3><p>Export supported formats, keep a local research library, and upgrade inside Voxlit when the workflow becomes recurring.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="how-it-works">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">How it works</p>
+            <h2>Five steps from raw Reddit thread to usable research.</h2>
+          </div>
+          <div class="step-rail">
+            <article class="reveal"><span>01</span><h3>Install Voxlit</h3><p>Add the Chrome extension from the Chrome Web Store and open the side panel.</p></article>
+            <article class="reveal"><span>02</span><h3>Open Reddit or paste source text</h3><p>Start from a Reddit thread or paste approved public source text when extraction is unavailable.</p></article>
+            <article class="reveal"><span>03</span><h3>Run plan-based research</h3><p>Use Lite, Standard, or Deep research where supported by your plan.</p></article>
+            <article class="reveal"><span>04</span><h3>Review evidence</h3><p>Read pain clusters, JTBD cards, quotes, scores, rivals, and source bibliography.</p></article>
+            <article class="reveal"><span>05</span><h3>Save, export, or sync</h3><p>Keep the research, export supported formats, or upgrade and Sync Plan inside Voxlit.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Feature system</p>
+            <h2>A focused workflow for pain mining, language capture, and market evidence.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><span>EV</span><h3>Evidence-first research</h3><p>Analyze Reddit threads, subreddit sets, topics, and approved pasted text with quotes, confidence, and source context preserved.</p></article>
+            <article class="feature-card reveal"><span>MS</span><h3>Manual pasted-source fallback</h3><p>Paste public Reddit comments or thread excerpts when page extraction is unavailable. Manual analysis counts as a research run.</p></article>
+            <article class="feature-card reveal"><span>PP</span><h3>Pain cluster detection</h3><p>Group repeated complaints by intensity, frequency, confidence, and quote support so the pattern is easier to judge.</p></article>
+            <article class="feature-card reveal"><span>JT</span><h3>JTBD and opportunity scoring</h3><p>Turn pain clusters into JTBD cards and qualitative score breakdowns for pain, money, rivals, gaps, and confidence.</p></article>
+            <article class="feature-card reveal"><span>CL</span><h3>Customer Language Bank</h3><p>Collect exact phrases, objections, buying triggers, comparison language, and copy angles with source-backed evidence.</p></article>
+            <article class="feature-card reveal"><span>SB</span><h3>Source Bibliography</h3><p>Keep source quotes, Reddit context, confidence, and bibliography details attached to report claims where available.</p></article>
+            <article class="feature-card reveal"><span>EX</span><h3>Exports by plan</h3><p>Move research into briefs, CSV, Markdown, JSON, HTML/PDF-style output, and integrations where supported by your plan.</p></article>
+            <article class="feature-card reveal"><span>RV</span><h3>Rival/workaround signals</h3><p>Separate products, manual workarounds, switching reasons, praise, dislikes, and gaps from the general conversation where supported.</p></article>
+            <article class="feature-card reveal"><span>AI</span><h3>Cloud AI privacy preview</h3><p>When a cloud provider is enabled, Voxlit previews what selected source content may be sent before provider-backed research starts.</p></article>
+            <article class="feature-card reveal"><span>SP</span><h3>Extension-first billing</h3><p>Install Voxlit, sign in inside the extension, upgrade from Settings &gt; Billing, then Sync Plan after checkout.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section demo-section" id="demo">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Output anatomy</p>
+            <h2>See the pieces Voxlit turns source text into.</h2>
+            <p>This mockup is illustrative, not a customer claim. It shows the evidence-backed report structure Voxlit is designed to produce.</p>
+          </div>
+          <div class="output-anatomy reveal">
+            <article>
+              <span>01 Pain Cluster</span>
+              <h3>Setup drag before value</h3>
+              <p>Repeated complaint grouped with intensity, frequency, confidence, and quote evidence.</p>
+            </article>
+            <article>
+              <span>02 JTBD Card</span>
+              <h3>When setup blocks momentum...</h3>
+              <p>Job, situation, desired progress, current workaround, and evidence state in one card.</p>
+            </article>
+            <article>
+              <span>03 Opportunity Score</span>
+              <h3>Pain, money, gap, rivals</h3>
+              <p>Qualitative breakdown for frequency, pain intensity, monetization signal, competitor pressure, solution gap, and confidence.</p>
+            </article>
+            <article>
+              <span>04 Language Bank</span>
+              <h3>"Setup is the expensive part"</h3>
+              <p>Exact phrasing, objections, buying triggers, and comparison language for positioning work.</p>
+            </article>
+            <article>
+              <span>05 Source Bibliography</span>
+              <h3>Quotes stay attached</h3>
+              <p>Source context, confidence, links where available, and report bibliography for audit.</p>
+            </article>
+            <article>
+              <span>06 Rival / Workaround</span>
+              <h3>Manual SOPs, spreadsheets, tools</h3>
+              <p>Products, replacements, switching friction, workaround patterns, and market gaps where supported.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="use-cases">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Use cases</p>
+            <h2>Built for people who need market truth before motion.</h2>
+          </div>
+          <div class="use-grid">
+            <article class="use-card reveal"><h3>Indie founders</h3><p>Choose MVP scope from repeated customer pain before shipping.</p></article>
+            <article class="use-card reveal"><h3>SaaS builders</h3><p>Validate positioning, gaps, and objections from live communities.</p></article>
+            <article class="use-card reveal"><h3>Marketers</h3><p>Turn customer language into sharper landing page and ad angles.</p></article>
+            <article class="use-card reveal"><h3>Agencies</h3><p>Ship audience research and rival scans with source-backed handoff.</p></article>
+            <article class="use-card reveal"><h3>Product teams</h3><p>Bring outside discovery signals into roadmap and feature debates.</p></article>
+            <article class="use-card reveal"><h3>Creators</h3><p>Find pain, demand, and content angles before publishing.</p></article>
+            <article class="use-card reveal"><h3>Idea hunters</h3><p>Spot markets where people already ask for better tools.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section comparison-section" id="comparison">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Comparison</p>
+            <h2>Focused research beats another blank chat box.</h2>
+          </div>
+          <p class="table-hint reveal">On smaller screens, swipe the table to compare each workflow.</p>
+          <div class="comparison-table reveal" role="region" aria-label="Voxlit comparison table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th>Capability</th>
+                  <th>Voxlit</th>
+                  <th>Manual Reddit Research</th>
+                  <th>Generic AI Chat</th>
+                  <th>Expensive Research Tools</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Reddit-specific workflow</td><td><b>Native</b> thread and subreddit workflow</td><td>Possible, slow</td><td>Manual context needed</td><td>Varies</td></tr>
+                <tr><td>Structured pain points</td><td><b>Grouped</b> with intensity and evidence</td><td>Manual notes</td><td>Prompt-dependent</td><td>Often available</td></tr>
+                <tr><td>Customer language</td><td><b>Quote-first</b> language library</td><td>Copy/paste work</td><td>Often over-summarized</td><td>Varies</td></tr>
+                <tr><td>Reports/export</td><td><b>Plan-based</b> exports</td><td>Manual docs</td><td>Manual formatting</td><td>Often strong</td></tr>
+                <tr><td>Monitoring</td><td><b>Founder/Team</b> workflows</td><td>Manual re-checking</td><td>Not native</td><td>Often costly</td></tr>
+                <tr><td>Rival insights</td><td><b>Tracked</b> mentions and switching signals</td><td>Scattered</td><td>Prompt-dependent</td><td>Often available</td></tr>
+                <tr><td>Affordability</td><td><b>Free-first</b>, then $19+</td><td>Time cost</td><td>Tool/API cost</td><td>Usually higher</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="comparison-cards reveal" aria-label="Voxlit comparison cards">
+            <article><span>Reddit workflow</span><strong>Voxlit</strong><p>Thread and subreddit workflow built around Reddit research.</p></article>
+            <article><span>Manual research</span><strong>Slow and scattered</strong><p>Useful signals exist, but notes, quotes, and rival mentions stay manual.</p></article>
+            <article><span>Generic AI chat</span><strong>Prompt-dependent</strong><p>You still gather context, paste threads, and format outputs yourself.</p></article>
+            <article><span>Research suites</span><strong>Powerful, often costly</strong><p>Broad tools can help, but are rarely shaped around Reddit-first discovery.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Pricing</p>
+            <h2>Start free. Pay when Reddit research becomes part of the workflow.</h2>
+            <p>Install Voxlit, run your first research, then upgrade inside the signed-in extension when the workflow is worth repeating. First paid Starter, Founder, and Team purchases include a 7-day fair-use refund window for light use. This website does not sell direct license keys or static checkout links.</p>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <span class="plan-name">Free</span>
+              <strong>$0</strong>
+              <p>Try the core Reddit research loop.</p>
+              <ul>
+                <li>3 research runs per free cycle</li>
+                <li>Lite research</li>
+                <li>Basic evidence-backed report preview</li>
+                <li>Manual pasted-source analysis counts as a research run</li>
+                <li>Advanced exports, monitoring, Deep Research, and Rival tracking locked</li>
+              </ul>
+              <a class="button button-plan" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+            </article>
+            <article class="price-card reveal">
+              <span class="plan-name">Starter</span>
+              <strong>$19/month</strong>
+              <p>Validate ideas and sharpen positioning.</p>
+              <ul>
+                <li>15 research runs per billing cycle</li>
+                <li>Lite and Standard research where supported</li>
+                <li>Evidence-backed reports</li>
+                <li>Manual pasted-source analysis</li>
+                <li>Brief, CSV, Markdown, and basic exports where supported</li>
+                <li>Source-backed insights</li>
+                <li>7-day fair-use refund window</li>
+              </ul>
+              <a class="button button-plan" href="#sync-plan">Upgrade inside Voxlit</a>
+            </article>
+            <article class="price-card featured reveal">
+              <div class="badge">Best for builders</div>
+              <span class="plan-name">Founder</span>
+              <strong>$49/month</strong>
+              <p>For recurring discovery, positioning, and market work.</p>
+              <ul>
+                <li>75 research runs per billing cycle</li>
+                <li>Deep Research where supported</li>
+                <li>Full evidence-backed reports</li>
+                <li>JTBD cards</li>
+                <li>Opportunity Score breakdown</li>
+                <li>Customer Language Bank</li>
+                <li>Source Bibliography</li>
+                <li>Advanced exports</li>
+                <li>Monitoring and Rival/Workaround signals where supported</li>
+                <li>7-day fair-use refund window</li>
+              </ul>
+              <a class="button button-primary" href="#sync-plan">Upgrade inside Voxlit</a>
+            </article>
+            <article class="price-card reveal">
+              <span class="plan-name">Team</span>
+              <strong>$129/month</strong>
+              <p>For agencies and small teams that need repeatable research.</p>
+              <ul>
+                <li>75 research runs per billing cycle</li>
+                <li>Founder features</li>
+                <li>5-seat allowance where supported</li>
+                <li>Support-assisted team setup</li>
+                <li>Need more than 5 seats? Contact Coreova for a custom team setup.</li>
+                <li>7-day fair-use refund window</li>
+              </ul>
+              <a class="button button-plan" href="#sync-plan">Upgrade inside Voxlit</a>
+            </article>
+          </div>
+          <p class="pricing-note reveal">First paid Starter, Founder, and Team purchases include a 7-day fair-use refund window. Eligibility is for minimal paid use: no more than 10% of included paid research runs, capped at one paid run, and no premium-only workflows completed. Contact Coreova Support within 7 days with your Voxlit account email and LemonSqueezy receipt/order ID.</p>
+        </div>
+      </section>
+
+      <section class="section sync-section" id="sync-plan">
+        <div class="section-inner sync-layout">
+          <div class="sync-copy-block reveal">
+            <div class="sync-status-panel">
+              <span class="sync-status-pill">Checkout success</span>
+              <h2>Payment received. Sync your plan inside Voxlit.</h2>
+              <p>Open Voxlit and go to Settings &rarr; Billing &rarr; Sync Plan. Paid features unlock after Supabase confirms the same account used for checkout. If it does not update right away, wait 1-2 minutes and click Sync Plan again.</p>
+              <div class="sync-path" aria-label="Sync plan path">
+                <span>Open Voxlit</span>
+                <span>Settings</span>
+                <span>Billing</span>
+                <span>Sync Plan</span>
+              </div>
+            </div>
+            <div class="sync-actions">
+              <a class="button button-primary" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install or open Voxlit</a>
+              <a class="button button-secondary" href="#pricing">Back to pricing</a>
+            </div>
+            <p class="sync-help">Still stuck after Sync Plan? Visit <a href="./support.html#payment-plan-help">Coreova Support</a> with your receipt/order ID.</p>
+            <p class="sync-help">Need a refund review during the first 7 days? Use the same support path with your Voxlit account email and LemonSqueezy receipt/order ID. Fair-use limits apply.</p>
+          </div>
+          <ol class="sync-steps reveal">
+            <li><strong>Open Voxlit extension</strong><span>Use the Chrome extension side panel or popup.</span></li>
+            <li><strong>Go to Settings &rarr; Billing</strong><span>Use the same account you used during checkout.</span></li>
+            <li><strong>Click Sync Plan</strong><span>Voxlit asks Supabase for the latest entitlement status.</span></li>
+            <li><strong>Unlock paid features</strong><span>Starter, Founder, or Team features unlock after confirmation.</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section trust-section" id="trust">
+        <div class="section-inner">
+          <div class="section-heading wide reveal">
+            <p class="eyebrow">Trust and security</p>
+            <h2>Useful research without confusing billing, hidden keys, or scraping behavior.</h2>
+          </div>
+          <div class="trust-grid">
+            <article class="trust-card reveal"><h3>Voxlit by Coreova</h3><p>Built as a calm, technical product for Reddit research workflows.</p></article>
+            <article class="trust-card reveal"><h3>LemonSqueezy billing</h3><p>Checkout and payment are handled through LemonSqueezy from the extension flow.</p></article>
+            <article class="trust-card reveal"><h3>Supabase sync</h3><p>Account, usage, subscription status, and plan entitlement are synced through Supabase.</p></article>
+            <article class="trust-card reveal"><h3>Fair-use refund window</h3><p>First paid Starter, Founder, and Team purchases can be reviewed for refund within 7 days when paid features have not been substantially used.</p></article>
+            <article class="trust-card reveal"><h3>No private keys in frontend</h3><p>Public website files contain no service-role keys, payment API keys, or webhook credentials.</p></article>
+            <article class="trust-card reveal"><h3>Extension-first upgrade</h3><p>Starting checkout inside Voxlit protects account matching after payment.</p></article>
+            <article class="trust-card reveal"><h3>Cloud AI preview</h3><p>When a cloud provider is enabled, Voxlit previews selected source content before provider-backed research starts.</p></article>
+            <article class="trust-card reveal"><h3>User-initiated extraction</h3><p>Voxlit analyzes Reddit content or pasted text selected by the user. It is not a mass scraper.</p></article>
+            <article class="trust-card reveal"><h3>No spam automation</h3><p>Voxlit is for research reports and evidence-backed decisions, not outreach automation or user profiling.</p></article>
+            <article class="trust-card reveal"><h3>Local-first research data</h3><p>Research projects, reports, source evidence, and settings are designed around browser-local storage.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section install-section" id="install">
+        <div class="section-inner install-layout">
+          <div class="reveal">
+            <p class="eyebrow">Install first</p>
+            <h2>Install free. Run the research before the roadmap meeting.</h2>
+            <p>Use Voxlit as an extension-first workflow: open the Chrome extension, sign in, run research, and upgrade inside Voxlit when Reddit intelligence becomes part of your weekly work.</p>
+            <div class="install-actions">
+              <a class="button button-primary" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit from Chrome Web Store</a>
+              <a class="button button-secondary" href="#pricing">View pricing</a>
+            </div>
+            <p class="install-note">Free includes 3 research runs per free cycle. Paid upgrades stay inside Voxlit so checkout and plan sync map to the right account.</p>
+          </div>
+          <div class="install-card reveal">
+            <h3>Safe paid flow</h3>
+            <ol>
+              <li>Install or open Voxlit.</li>
+              <li>Create an account or sign in inside the extension.</li>
+              <li>Choose Starter, Founder, or Team in Settings &rarr; Billing.</li>
+              <li>Complete LemonSqueezy checkout.</li>
+              <li>Return to Voxlit and click Sync Plan.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Answers before your first Reddit research run.</h2>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-card reveal"><span>01</span><h3>What is Voxlit?</h3><p>Voxlit is a Chrome extension and Reddit customer research engine by Coreova. It turns Reddit conversations into painful problems, exact customer language, source-backed evidence, opportunity scores, rival insights, reports, exports, and monitoring workflows.</p></article>
+            <article class="faq-card reveal"><span>02</span><h3>Is Voxlit free?</h3><p>Yes. The Free plan includes 3 Lite research runs per free cycle, so you can try the Reddit research workflow before upgrading.</p></article>
+            <article class="faq-card reveal"><span>03</span><h3>Why do I need an account?</h3><p>An account lets Supabase match usage, limits, and subscription entitlement to the correct Voxlit user.</p></article>
+            <article class="faq-card reveal"><span>04</span><h3>Why upgrade inside the extension?</h3><p>The extension-first flow includes authenticated user context, which helps payment map to the correct Supabase account.</p></article>
+            <article class="faq-card reveal"><span>05</span><h3>What happens after payment?</h3><p>Open Voxlit, go to Settings &rarr; Billing, and click Sync Plan. Paid features unlock after Supabase confirms your subscription.</p></article>
+            <article class="faq-card reveal"><span>06</span><h3>How do I sync my plan?</h3><p>Open the extension, go to Settings &rarr; Billing, click Sync Plan, and wait for entitlement status to refresh. If it does not update immediately, wait 1-2 minutes and click Sync Plan again.</p></article>
+            <article class="faq-card reveal"><span>07</span><h3>Can I paste source text manually?</h3><p>Yes. Manual pasted-source analysis is available for approved public source text and counts as a research run.</p></article>
+            <article class="faq-card reveal"><span>08</span><h3>Can I export insights?</h3><p>Starter supports brief, CSV, and Markdown exports where supported. Founder and Team unlock advanced exports and integrations where supported.</p></article>
+            <article class="faq-card reveal"><span>09</span><h3>Does it support monitoring?</h3><p>Monitoring workflows are available on Founder and Team plans where supported.</p></article>
+            <article class="faq-card reveal"><span>10</span><h3>Does it track rivals?</h3><p>Voxlit extracts competitor, rival, and workaround mentions, with higher-plan tracking workflows where supported.</p></article>
+            <article class="faq-card reveal"><span>11</span><h3>Does the website sell plans directly?</h3><p>No. Install Voxlit first, sign in inside the extension, and upgrade from Settings &rarr; Billing so checkout maps to the right account.</p></article>
+            <article class="faq-card reveal"><span>12</span><h3>Is there a refund window?</h3><p>Yes. First paid Starter, Founder, and Team purchases include a 7-day fair-use refund window when paid features have not been substantially used. Contact Coreova Support within 7 days with your Voxlit account email and LemonSqueezy receipt/order ID.</p></article>
+            <article class="faq-card reveal"><span>13</span><h3>Is Voxlit a scraper or outreach tool?</h3><p>No. Voxlit is for user-initiated Reddit research, source-backed reports, and exports. It does not automate spam or outreach.</p></article>
+            <article class="faq-card reveal"><span>14</span><h3>Can I cancel?</h3><p>Use the billing support path connected to your LemonSqueezy subscription. The extension-first flow keeps subscription changes tied to the correct account.</p></article>
+            <article class="faq-card reveal"><span>15</span><h3>How do I start using Voxlit?</h3><p>Install the Chrome extension, open Voxlit, sign in or create an account, and run your first free Reddit research workflow.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="section-inner final-inner reveal">
+          <p class="eyebrow">Start with live customer language</p>
+          <h2>Stop building from guesses. Start with Reddit evidence.</h2>
+          <p>Free plan includes 3 research runs per free cycle. First paid purchases include a 7-day fair-use refund window.</p>
+          <div class="final-actions">
+            <a class="button button-primary" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+            <a class="button button-secondary" href="#pricing">View pricing</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Voxlit home">
+            <img src="./assets/voxlit-icon.svg" width="38" height="38" alt="">
+            <span>Voxlit</span>
+            <small>by Coreova</small>
+          </a>
+          <p>Reddit customer intelligence for founders, SaaS builders, marketers, agencies, creators, and product teams.</p>
+        </div>
+        <nav aria-label="Footer product links">
+          <a href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#sync-plan">Sync Plan</a>
+        </nav>
+        <nav aria-label="Footer policy links">
+          <a href="./privacy.html">Privacy</a>
+          <a href="./terms.html">Terms</a>
+          <a href="./support.html">Support</a>
+          <a href="https://coreova.github.io/" target="_blank" rel="noopener noreferrer">Coreova</a>
+          <a href="#demo">Demo</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright 2026 Coreova. Voxlit by Coreova.</span>
+        <span>Extension-first upgrade flow. No direct static checkout links.</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

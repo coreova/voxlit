@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Voxlit">
+  <rect width="128" height="128" rx="24" fill="#070A16"/>
+  <circle cx="60" cy="56" r="32" fill="none" stroke="#3A5BFF" stroke-width="9"/>
+  <path d="M86 82l24 24" stroke="#22E6C8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M44 46h32M44 60h24M44 74h16" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round"/>
+</svg>

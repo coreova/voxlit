@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy - Voxlit</title>
+    <meta name="description" content="Privacy information for Voxlit, a local-first Reddit customer intelligence Chrome extension by Coreova.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#070A16">
+    <link rel="canonical" href="https://coreova.github.io/voxlit/privacy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://coreova.github.io/voxlit/privacy.html">
+    <meta property="og:title" content="Privacy - Voxlit by Coreova">
+    <meta property="og:description" content="Privacy information for Voxlit, a local-first Reddit customer intelligence Chrome extension with extension-first billing and Sync Plan.">
+    <meta property="og:image" content="https://coreova.github.io/voxlit/assets/voxlit-og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy - Voxlit by Coreova">
+    <meta name="twitter:description" content="Privacy information for Voxlit, a local-first Reddit customer intelligence Chrome extension.">
+    <meta name="twitter:image" content="https://coreova.github.io/voxlit/assets/voxlit-og.png">
+    <link rel="icon" href="./assets/voxlit-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./assets/voxlit-icon128.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-header>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="brand" href="./index.html#top" aria-label="Voxlit home">
+          <img src="./assets/voxlit-icon.svg" width="40" height="40" alt="">
+          <span>Voxlit</span>
+          <small>by Coreova</small>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-nav-toggle>
+          <span></span><span></span><span></span><span class="sr-only">Open menu</span>
+        </button>
+        <div class="nav-menu" id="site-menu" data-nav-menu>
+          <a href="./index.html#features">Features</a>
+          <a href="./index.html#how-it-works">How it works</a>
+          <a href="./index.html#pricing">Pricing</a>
+          <a href="./support.html">Support</a>
+          <a class="nav-menu-cta" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+        </div>
+        <a class="nav-cta" href="https://chromewebstore.google.com/detail/clpghjcccfnacillgjgplonjmonablem" target="_blank" rel="noopener noreferrer">Install Voxlit</a>
+      </nav>
+    </header>
+
+    <main id="main" class="subpage-main">
+      <section class="subpage-hero">
+        <div class="signal-field" aria-hidden="true"><span class="scan-line"></span><i class="dot dot-a"></i><i class="dot dot-b"></i></div>
+        <div class="section-inner">
+          <p class="eyebrow">Privacy</p>
+          <h1>Privacy for Reddit research workflows.</h1>
+          <p>Voxlit is built around local-first research data, user-controlled AI provider choice, user-initiated source analysis, and account-linked plan sync through the signed-in extension.</p>
+          <p>Last updated: May 17, 2026</p>
+        </div>
+      </section>
+
+      <section class="policy-section">
+        <div class="section-inner policy-layout">
+          <aside class="policy-aside">
+            <strong>Voxlit privacy</strong>
+            <a href="./index.html">Back to home</a>
+            <a href="./support.html">Support</a>
+            <a href="./terms.html">Terms</a>
+            <a href="mailto:coreova@outlook.com?subject=Voxlit%20privacy%20billing%20or%20account%20question">Contact Coreova</a>
+          </aside>
+          <div class="policy-content">
+            <article class="policy-card">
+              <h2>Local-first research data</h2>
+              <p>Voxlit stores research projects, reports, source evidence, monitoring history, saved quotes, audience profiles, settings, integration credentials, and Reddit OAuth tokens locally in the browser.</p>
+              <p>Voxlit is a product of Coreova.</p>
+            </article>
+            <article class="policy-card">
+              <h2>Reddit and AI provider data</h2>
+              <p>Voxlit does not collect Chrome browsing history and does not read non-Reddit pages. Reddit usernames are anonymized before AI processing where the extension workflow supports it.</p>
+              <p>Reddit post and comment text is not sent to a cloud AI provider until the user accepts the provider-specific preview for the currently selected provider. Voxlit supports Local analysis, OpenAI, Claude, Gemini, OpenRouter, and DeepSeek. If no provider is configured, Local analysis is used.</p>
+              <p>Inside Voxlit, cloud AI workflows show a compact preview explaining which Reddit content is being analyzed and which provider is enabled before research starts. Switching providers resets the acknowledgement and requires consent again for the new provider.</p>
+              <p>Provider connection tests use a small JSON health-check prompt and no Reddit source text, but still require the cloud AI preview acknowledgement for that provider. Manual pasted-source research analyzes only text and optional Reddit source URLs entered by the user. Manual pasted-source analysis counts as a research run.</p>
+            </article>
+            <article class="policy-card">
+              <h2>Accounts, billing, and plan sync</h2>
+              <p>When a user creates an account, signs in, resets a password, syncs a plan, records usage, or starts checkout, Voxlit contacts Coreova's Supabase project for authentication, entitlement, usage, and billing workflow. Supabase receives account, billing, entitlement, and usage metadata only, not raw Reddit post/comment text or manual pasted source text.</p>
+              <p>Paid checkout is created through Supabase Edge Functions and LemonSqueezy so purchases can be matched to the signed-in account. Paid usage resets follow subscription billing cycles; free usage uses a 30-day free cycle.</p>
+              <p>The public website does not provide direct LemonSqueezy store purchases or license-key activation. Upgrade inside Voxlit, then use Settings &rarr; Billing &rarr; Sync Plan.</p>
+            </article>
+            <article class="policy-card">
+              <h2>Exports and integrations</h2>
+              <p>User-triggered integrations may send report summaries or source-backed records to the user's configured Slack, Zapier, Notion, Airtable, Google Docs, or Google Sheets-compatible workflow.</p>
+              <p>Exported reports include source evidence, Reddit source attribution, confidence, and bibliography details when available, but not local API keys, OAuth tokens, sign-in sessions, or integration secrets.</p>
+            </article>
+            <article class="policy-card">
+              <h2>Keys, deletion, and responsible use</h2>
+              <p>No private Supabase service-role key, LemonSqueezy API key, or webhook secret belongs in public website code.</p>
+              <p>Data can be deleted from Voxlit Settings with Clear Workspace Data, which preserves account, plan, and usage state while removing local research data. Local backup exports exclude API keys, integration webhooks/tokens, Reddit OAuth tokens, sign-in sessions, and cloud AI acknowledgements. Imported backups do not overwrite local secrets.</p>
+              <p>Voxlit must not be used to profile, harass, identify, or monitor individual Reddit users.</p>
+              <p>Voxlit is not a mass scraper and does not automate spam, outreach, or private-message campaigns.</p>
+              <p>Local feedback and activation events are browser-local product QA signals and do not store raw Reddit content.</p>
+              <p>Voxlit uses user data only to provide and improve its Reddit research, report, export, billing, and account-sync features. Voxlit's use and transfer of user data is intended to comply with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+              <p>For privacy, billing, or account questions, contact Coreova at <a href="mailto:coreova@outlook.com?subject=Voxlit%20privacy%20billing%20or%20account%20question">coreova@outlook.com</a>.</p>
+              <p>Do not send passwords, card numbers, API keys, or private tokens by email.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="./index.html#top" aria-label="Voxlit home">
+            <img src="./assets/voxlit-icon.svg" width="38" height="38" alt="">
+            <span>Voxlit</span>
+            <small>by Coreova</small>
+          </a>
+          <p>Reddit customer intelligence for founders, SaaS builders, marketers, agencies, creators, and product teams.</p>
+        </div>
+        <nav aria-label="Footer product links">
+          <a href="./index.html#features">Features</a>
+          <a href="./index.html#pricing">Pricing</a>
+          <a href="./index.html#faq">FAQ</a>
+        </nav>
+        <nav aria-label="Footer policy links">
+          <a href="./privacy.html">Privacy</a>
+          <a href="./terms.html">Terms</a>
+          <a href="./support.html">Support</a>
+          <a href="https://coreova.github.io/" target="_blank" rel="noopener noreferrer">Coreova</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
